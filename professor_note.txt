@@ -1,0 +1,1 @@
+prezentaciji rezultata koje ste postigli sa detektorom objekata na morskim SAR scenama. Na temelju iskustva u praktičnom zadatku kojeg ste imali prokomentirati ćemo postupke učenja, utjecaj hiperparametara, pripremu podataka i eventualni predprocesing te ostalih izazova koje ste imali tijekom eksperimenta.
